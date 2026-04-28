@@ -1,0 +1,23 @@
+*
+
+!.gitignore
+!app/
+!docs/
+!data/
+!.papercrane/
+
+# Within app/, exclude scaffolded files (regenerated each cold start)
+app/layout.tsx
+app/globals.css
+app/page.tsx
+
+node_modules/
+.next/
+.env
+.env.local
+package.json
+package-lock.json
+tsconfig.json
+postcss.config.mjs
+next.config.mjs
+.npmrc
